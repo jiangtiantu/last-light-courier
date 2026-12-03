@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0c1920"><meta name="description" content="Pilot a tiny boat through a flooded harbor and relight its lighthouse. An original browser game by Low Orbit Workshop.">
+<title>Last Light Courier | Low Orbit Workshop</title><link rel="icon" type="image/svg+xml" href="./mark.svg"><link rel="stylesheet" href="./style.css"></head>
+<body><main class="shell">
+<header class="mast"><a href="./" class="brand"><img src="./mark.svg" alt="">LOW ORBIT WORKSHOP</a><span>HARBOR SERVICE / 01</span></header>
+<section class="head"><div><p class="kicker">A STORM HARBOR ADVENTURE</p><h1>Last Light <em>Courier</em></h1></div><p>Three lantern cores. One last crossing before the lights go out.</p></section>
+<section class="game" aria-label="Last Light Courier game">
+<header class="hud"><div><span class="tag">TOWER</span><span id="lamps" aria-label="0 of 3 lanterns delivered"><i></i><i></i><i></i></span></div><div class="time"><span class="tag">STORM</span><strong id="clock">3:00</strong></div><div class="tools"><button type="button" id="sound" aria-pressed="false" title="Toggle sound">Sound off</button><button type="button" id="pause" hidden>Pause</button></div></header>
+<div class="stage"><canvas id="harbor" width="1152" height="672" aria-label="Stormy harbor map. Use the steering buttons or arrow keys to move the boat."></canvas>
+<div class="overlay" id="overlay"><section class="story"><p class="kicker" id="phase">NIGHT WATCH · DISTRESS SIGNAL</p><h2 id="title">Keep the light alive.</h2><p id="paragraph">A storm tore three lantern cores from the tower. Bring them home one at a time before the beacon goes dark.</p><button class="primary" type="button" id="launch">Launch boat <span>↗</span></button></section></div>
+</div>
+<div class="readout"><span class="message" id="message" role="status">The harbor is waiting.</span><span id="cargo" class="tag">HOLD EMPTY</span></div>
+<div class="dock">
+ <div class="pad" aria-label="Touch steering">
+  <button id="up" data-x="0" data-y="-1" aria-label="Steer north">↑</button>
+  <button id="left" data-x="-1" data-y="0" aria-label="Steer west">←</button>
+  <button id="down" data-x="0" data-y="1" aria-label="Steer south">↓</button>
+  <button id="right" data-x="1" data-y="0" aria-label="Steer east">→</button>
+ </div>
+ <div class="guide"><b>Arrow keys / WASD</b> or hold a direction on the touch pad.<br><span>Glowing lanterns are cargo. The amber ring is home.</span></div>
+</div></section><footer><span>LOW ORBIT WORKSHOP</span><span>ORIGINAL GAME / NO ACCOUNT REQUIRED</span></footer>
+</main><script type="module" src="./app.mjs"></script></body></html>
